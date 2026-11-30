@@ -94,7 +94,7 @@ Installation
 
 1. Clone the repository:
    
-   git clone YOUR_GITHUB_REPOSITORY_URL
+   git clone https://github.com/maiabobakr689-cell/inventory-management.git
 
 2. Navigate to the project folder:
    
@@ -134,4 +134,12 @@ Protected endpoints require a valid Laravel Sanctum Bearer Token.
 
 Developer
 
-Developed as a PHP and Laravel Backend project.
+Developed by Mai Abobakr
+
+PHP & Laravel Backend Developer
+
+Copyright
+
+Copyright © 2026 Mai Abobakr. All rights reserved.
+
+This project is published for portfolio and educational purposes. No permission is granted to reproduce, distribute, or modify this code without the author's permission.
